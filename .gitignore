@@ -1,0 +1,32 @@
+# Build outputs
+bin/
+obj/
+
+# Visual Studio cache
+.vs/
+
+# User-specific files
+*.user
+*.rsuser
+*.suo
+
+# Logs and test results
+TestResults/
+*.log
+
+# Packaging
+*.nupkg
+*.snupkg
+
+# IDE configs (optional)
+# .idea/
+# .vscode/
+
+# Coverage
+coverage/
+
+# Debug symbols
+*.pdb
+
+# Temporary
+.tmp/
